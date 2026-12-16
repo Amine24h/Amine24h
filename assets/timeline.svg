@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-labelledby="t d">
+<title id="t">Career timeline, 2012 to today</title>
+<desc id="d">2012 to 2018 software engineer in Algiers; 2017 to 2021 software development team lead at Algérienne des Eaux; 2022 to 2023 senior software developer at Mediq; 2023 to 2024 lead developer at Levio; September 2024 to today architect at Slalom.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}@keyframes k2{0%{stroke-dashoffset:60;opacity:0}0.1%{stroke-dashoffset:60;opacity:1}70%{stroke-dashoffset:-866;opacity:1}70.1%,100%{stroke-dashoffset:-866;opacity:0}}.p1{animation:k2 6s linear infinite}.bc{transform-origin:896px 104px}@keyframes k3{0%{transform:scale(1);opacity:.8}80%,100%{transform:scale(3.2);opacity:0}}.bc{animation:k3 2.6s ease-out infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1126"/><stop offset="1" stop-color="#050811"/></linearGradient><clipPath id="clip"><rect width="1000" height="236" rx="18"/></clipPath><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#7f9bff" opacity=".13"/></pattern><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2de2ff" stop-opacity=".55"/><stop offset=".45" stop-color="#1f2d55"/><stop offset="1" stop-color="#9b7bff" stop-opacity=".55"/></linearGradient><radialGradient id="gl0"><stop offset="0" stop-color="#ffb648" stop-opacity="0.13"/><stop offset="1" stop-color="#ffb648" stop-opacity="0"/></radialGradient><linearGradient id="tl" x1="0" x2="1"><stop offset="0" stop-color="#2de2ff" stop-opacity=".2"/><stop offset=".6" stop-color="#9b7bff"/><stop offset="1" stop-color="#ffb648"/></linearGradient></defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="236" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="236" rx="18" fill="url(#dots)"/>
+<circle cx="900" cy="110" r="300" fill="url(#gl0)" class="halo"/>
+<rect x="30" y="102.5" width="866" height="3" rx="1.5" fill="url(#tl)"/>
+<path class="p1" d="M30 104L896 104" fill="none" stroke="#ffffff" stroke-width="12" stroke-opacity="0.1" stroke-linecap="round" stroke-dasharray="60 926" stroke-dashoffset="-500"/><path class="p1" d="M30 104L896 104" fill="none" stroke="#ffffff" stroke-width="7" stroke-opacity="0.22" stroke-linecap="round" stroke-dasharray="60 926" stroke-dashoffset="-500"/><path class="p1" d="M30 104L896 104" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="1" stroke-linecap="round" stroke-dasharray="60 926" stroke-dashoffset="-500"/>
+<text x="104" y="74" font-size="19" font-weight="700" fill="#2de2ff" text-anchor="middle" class="m">2012</text>
+<circle cx="104" cy="104" r="9" fill="#050811" stroke="#2de2ff" stroke-width="2.5"/><circle cx="104" cy="104" r="3.5" fill="#2de2ff"/>
+<text x="104" y="148" font-size="19.5" font-weight="700" fill="#eaf1ff" text-anchor="middle">Software Engineer</text>
+<text x="104" y="173" font-size="16.5" font-weight="400" fill="#9aabd2" text-anchor="middle">Algiers</text>
+<text x="302" y="74" font-size="19" font-weight="700" fill="#2de2ff" text-anchor="middle" class="m">2017</text>
+<circle cx="302" cy="104" r="9" fill="#050811" stroke="#2de2ff" stroke-width="2.5"/><circle cx="302" cy="104" r="3.5" fill="#2de2ff"/>
+<text x="302" y="148" font-size="19.5" font-weight="700" fill="#eaf1ff" text-anchor="middle">Team Lead</text>
+<text x="302" y="173" font-size="16.5" font-weight="400" fill="#9aabd2" text-anchor="middle">Algérienne des Eaux</text>
+<text x="500" y="74" font-size="19" font-weight="700" fill="#6fb2ff" text-anchor="middle" class="m">2022</text>
+<circle cx="500" cy="104" r="9" fill="#050811" stroke="#6fb2ff" stroke-width="2.5"/><circle cx="500" cy="104" r="3.5" fill="#6fb2ff"/>
+<text x="500" y="148" font-size="19.5" font-weight="700" fill="#eaf1ff" text-anchor="middle">Senior Developer</text>
+<text x="500" y="173" font-size="16.5" font-weight="400" fill="#9aabd2" text-anchor="middle">Mediq</text>
+<text x="698" y="74" font-size="19" font-weight="700" fill="#9b7bff" text-anchor="middle" class="m">2023</text>
+<circle cx="698" cy="104" r="9" fill="#050811" stroke="#9b7bff" stroke-width="2.5"/><circle cx="698" cy="104" r="3.5" fill="#9b7bff"/>
+<text x="698" y="148" font-size="19.5" font-weight="700" fill="#eaf1ff" text-anchor="middle">Lead Developer</text>
+<text x="698" y="173" font-size="16.5" font-weight="400" fill="#9aabd2" text-anchor="middle">Levio</text>
+<text x="896" y="74" font-size="19" font-weight="700" fill="#ffb648" text-anchor="middle" class="m">2024 → now</text>
+<circle class="bc" cx="896" cy="104" r="9" fill="none" stroke="#ffb648" stroke-width="2"/>
+<circle cx="896" cy="104" r="11" fill="#050811" stroke="#ffb648" stroke-width="2.5"/><circle cx="896" cy="104" r="5" fill="#ffb648"/>
+<text x="896" y="148" font-size="19.5" font-weight="700" fill="#eaf1ff" text-anchor="middle">Architect</text>
+<text x="896" y="173" font-size="16.5" font-weight="400" fill="#9aabd2" text-anchor="middle">Slalom</text>
+<text x="500" y="212" font-size="14.5" font-weight="400" fill="#5d6e9a" text-anchor="middle" class="m" letter-spacing="1.5">Web · mobile · cloud · agentic AI</text>
+</g>
+<rect x=".75" y=".75" width="998.5" height="234.5" rx="17.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<path d="M32 14H14V32" fill="none" stroke="#2de2ff" stroke-width="1.5" opacity=".55"/>
+<path d="M968 14H986V32" fill="none" stroke="#2de2ff" stroke-width="1.5" opacity=".55"/>
+<path d="M32 222H14V204" fill="none" stroke="#2de2ff" stroke-width="1.5" opacity=".55"/>
+<path d="M968 222H986V204" fill="none" stroke="#2de2ff" stroke-width="1.5" opacity=".55"/>
+<text x="964" y="30" font-size="12.5" font-weight="400" fill="#5d6e9a" text-anchor="end" class="m" letter-spacing="1.5">12+ YEARS</text>
+</svg>

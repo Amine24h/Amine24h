@@ -18,6 +18,10 @@ I wanted the walls outside the agent, with no VM and no extra user account, and 
 - **Review:** the agent commits only inside its copy. `sandyard diff` shows the changes with security-sensitive files first, and `sandyard land` fast-forwards them onto your branch. You push yourself.
 - **Fail closed:** `sandyard check` tests every protection on the machine, and if one is missing Sandyard refuses to start rather than pretend.
 
+<p align="center">
+  <img src="assets/yard.svg" width="100%" alt="How a yard is built, outside in: a systemd user service with memory, CPU, process and time limits; a supervisor; a private user and network namespace; bubblewrap with an empty root; nono with Landlock and seccomp; a starter; then the agent working in its own Git copy. A network filter lets only allowlisted HTTPS servers through and refuses plain HTTP and private addresses.">
+</p>
+
 Under the hood it layers bubblewrap (outer wall), a pinned and SHA-256-verified `nono` sandbox (Landlock, seccomp), a per-yard network filter and a private network namespace. It ships presets for Claude Code and Codex, and `--` runs any other CLI agent.
 
 ## How it was built
@@ -29,10 +33,18 @@ I ran the project the way I'd run an agentic team for a client:
 3. **Proof-based tests.** Every security test runs the same attempt outside the yard and expects it to succeed, asserts the exact error inside (for example `EACCES`, not just "non-zero"), and checks from outside that nothing is left running.
 4. **Built privately, published on purpose.** The code is built in a private repository and copied to the public one by a script with an explicit list of public files, so nothing private leaks.
 
+<p align="center">
+  <img src="assets/pipeline.svg" width="100%" alt="The workflow: 1. Spec, reviewed first. 2. Coding agent writes on a branch. 3. A second model checks every change. 4. Human review. 5. Merge, by the owner only. Then the next task starts.">
+</p>
+
 In the first three days that meant 86 pull requests, 47 of them merged, and about 32,000 lines of Rust with 44,000 lines of tests.
 
 ## What I'd bring to your team
 
-The same approach works outside Sandyard: clear specs, agents on short leashes, a second reviewer that proves the work, and a human who decides what ships. I help teams set this up for .NET, Python, AWS and Azure projects, part-time and remote.
+The same approach works outside Sandyard: clear specs, agents on short leashes, a second reviewer that proves the work, and a human who decides what ships. I help teams set this up for .NET, Python, AWS and Azure projects.
 
-[LinkedIn](https://www.linkedin.com/in/amine24h)
+<p align="center">
+  <a href="https://www.linkedin.com/in/amine24h"><img src="assets/cta.svg" width="100%" alt="Let's build something. Connect on LinkedIn: linkedin.com/in/amine24h"></a>
+</p>
+
+[Connect on LinkedIn](https://www.linkedin.com/in/amine24h) · [Back to my profile](https://github.com/Amine24h)

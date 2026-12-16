@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 478" width="1000" height="478" role="img" aria-labelledby="t d">
+<title id="t">Tech stack</title>
+<desc id="d">AI and agents: Claude Code, OpenAI Codex, GitHub Copilot, Azure OpenAI, RAG, MCP. Languages: C#, Python, TypeScript, Java. Back and front end: .NET 8, ASP.NET Core, FastAPI, React, Angular. AWS: Lambda, API Gateway, SNS, SQS. Azure: Functions, Durable Functions, Service Bus, AI Foundry. Delivery: Azure DevOps, Terraform, Docker, Kubernetes, Jira.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace}@keyframes k1{0%,100%{opacity:.5}8%{opacity:1}26%{opacity:.5}}.c2{animation:k1 7s ease-out 0.00s infinite}.c3{animation:k1 7s ease-out 0.13s infinite}.c4{animation:k1 7s ease-out 0.26s infinite}.c5{animation:k1 7s ease-out 0.39s infinite}.c6{animation:k1 7s ease-out 0.52s infinite}.c7{animation:k1 7s ease-out 0.65s infinite}.c8{animation:k1 7s ease-out 0.78s infinite}.c9{animation:k1 7s ease-out 0.91s infinite}.c10{animation:k1 7s ease-out 1.04s infinite}.c11{animation:k1 7s ease-out 1.17s infinite}.c12{animation:k1 7s ease-out 1.30s infinite}.c13{animation:k1 7s ease-out 1.43s infinite}.c14{animation:k1 7s ease-out 1.56s infinite}.c15{animation:k1 7s ease-out 1.69s infinite}.c16{animation:k1 7s ease-out 1.82s infinite}.c17{animation:k1 7s ease-out 1.95s infinite}.c18{animation:k1 7s ease-out 2.08s infinite}.c19{animation:k1 7s ease-out 2.21s infinite}.c20{animation:k1 7s ease-out 2.34s infinite}.c21{animation:k1 7s ease-out 2.47s infinite}.c22{animation:k1 7s ease-out 2.60s infinite}.c23{animation:k1 7s ease-out 2.73s infinite}.c24{animation:k1 7s ease-out 2.86s infinite}.c25{animation:k1 7s ease-out 2.99s infinite}.c26{animation:k1 7s ease-out 3.12s infinite}.c27{animation:k1 7s ease-out 3.25s infinite}.c28{animation:k1 7s ease-out 3.38s infinite}.c29{animation:k1 7s ease-out 3.51s infinite}@keyframes k31{0%{transform:translateX(-360px)}55%,100%{transform:translateX(1200px)}}.sh30{animation:k31 7s ease-in-out 0s infinite}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1126"/><stop offset="1" stop-color="#050811"/></linearGradient><clipPath id="clip"><rect width="1000" height="478" rx="18"/></clipPath><pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1.2" cy="1.2" r="1.2" fill="#7f9bff" opacity=".13"/></pattern><linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2de2ff" stop-opacity=".55"/><stop offset=".45" stop-color="#1f2d55"/><stop offset="1" stop-color="#9b7bff" stop-opacity=".55"/></linearGradient><radialGradient id="gl0"><stop offset="0" stop-color="#2de2ff" stop-opacity="0.12"/><stop offset="1" stop-color="#2de2ff" stop-opacity="0"/></radialGradient><radialGradient id="gl1"><stop offset="0" stop-color="#9b7bff" stop-opacity="0.14"/><stop offset="1" stop-color="#9b7bff" stop-opacity="0"/></radialGradient><linearGradient id="sh30" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="0.06"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="478" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="478" rx="18" fill="url(#dots)"/>
+<circle cx="120" cy="60" r="320" fill="url(#gl0)" class="halo"/>
+<circle cx="920" cy="438" r="320" fill="url(#gl1)" class="halo"/>
+<rect x="30" y="50" width="4" height="28" rx="2" fill="#ffb648"/>
+<text x="46" y="71" font-size="19" font-weight="700" fill="#eaf1ff">AI and agents</text>
+
+<rect x="212" y="44" width="161" height="40" rx="9" fill="#ffb648" fill-opacity=".07"/><rect class="c2" x="212" y="44" width="161" height="40" rx="9" fill="none" stroke="#ffb648" stroke-width="1.6"/>
+<text x="292.373" y="71" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Claude Code</text>
+<rect x="383" y="44" width="177" height="40" rx="9" fill="#ffb648" fill-opacity=".07"/><rect class="c3" x="383" y="44" width="177" height="40" rx="9" fill="none" stroke="#ffb648" stroke-width="1.6"/>
+<text x="471.131" y="71" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">OpenAI Codex</text>
+<rect x="570" y="44" width="179" height="40" rx="9" fill="#ffb648" fill-opacity=".07"/><rect class="c4" x="570" y="44" width="179" height="40" rx="9" fill="none" stroke="#ffb648" stroke-width="1.6"/>
+<text x="659.041" y="71" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">GitHub Copilot</text>
+<rect x="759" y="44" width="172" height="40" rx="9" fill="#ffb648" fill-opacity=".07"/><rect class="c5" x="759" y="44" width="172" height="40" rx="9" fill="none" stroke="#ffb648" stroke-width="1.6"/>
+<text x="844.665" y="71" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Azure OpenAI</text>
+<rect x="212" y="94" width="74" height="40" rx="9" fill="#ffb648" fill-opacity=".07"/><rect class="c6" x="212" y="94" width="74" height="40" rx="9" fill="none" stroke="#ffb648" stroke-width="1.6"/>
+<text x="249.067" y="121" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">RAG</text>
+<rect x="296" y="94" width="78" height="40" rx="9" fill="#ffb648" fill-opacity=".07"/><rect class="c7" x="296" y="94" width="78" height="40" rx="9" fill="none" stroke="#ffb648" stroke-width="1.6"/>
+<text x="335.372" y="121" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">MCP</text>
+<rect x="30" y="162" width="4" height="28" rx="2" fill="#2de2ff"/>
+<text x="46" y="183" font-size="19" font-weight="700" fill="#eaf1ff">Languages</text>
+<path d="M30 145H966" stroke="#1f2d55" stroke-width="1" opacity=".6"/>
+<rect x="212" y="156" width="59" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c8" x="212" y="156" width="59" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="241.511" y="183" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">C#</text>
+<rect x="281" y="156" width="103" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c9" x="281" y="156" width="103" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="332.535" y="183" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Python</text>
+<rect x="394" y="156" width="142" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c10" x="394" y="156" width="142" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="465.043" y="183" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">TypeScript</text>
+<rect x="546" y="156" width="78" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c11" x="546" y="156" width="78" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="585.27" y="183" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Java</text>
+<rect x="30" y="224" width="4" height="28" rx="2" fill="#2de2ff"/>
+<text x="46" y="245" font-size="19" font-weight="700" fill="#eaf1ff">Back and front</text>
+<path d="M30 207H966" stroke="#1f2d55" stroke-width="1" opacity=".6"/>
+<rect x="212" y="218" width="98" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c12" x="212" y="218" width="98" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="261.057" y="245" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">.NET 8</text>
+<rect x="320" y="218" width="175" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c13" x="320" y="218" width="175" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="407.639" y="245" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">ASP.NET Core</text>
+<rect x="505" y="218" width="108" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c14" x="505" y="218" width="108" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="559.377" y="245" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">FastAPI</text>
+<rect x="624" y="218" width="88" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c15" x="624" y="218" width="88" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="667.699" y="245" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">React</text>
+<rect x="722" y="218" width="111" height="40" rx="9" fill="#2de2ff" fill-opacity=".07"/><rect class="c16" x="722" y="218" width="111" height="40" rx="9" fill="none" stroke="#2de2ff" stroke-width="1.6"/>
+<text x="777.376" y="245" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Angular</text>
+<rect x="30" y="286" width="4" height="28" rx="2" fill="#9b7bff"/>
+<text x="46" y="307" font-size="19" font-weight="700" fill="#eaf1ff">AWS</text>
+<path d="M30 269H966" stroke="#1f2d55" stroke-width="1" opacity=".6"/>
+<rect x="212" y="280" width="112" height="40" rx="9" fill="#9b7bff" fill-opacity=".07"/><rect class="c17" x="212" y="280" width="112" height="40" rx="9" fill="none" stroke="#9b7bff" stroke-width="1.6"/>
+<text x="267.755" y="307" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Lambda</text>
+<rect x="334" y="280" width="159" height="40" rx="9" fill="#9b7bff" fill-opacity=".07"/><rect class="c18" x="334" y="280" width="159" height="40" rx="9" fill="none" stroke="#9b7bff" stroke-width="1.6"/>
+<text x="413.251" y="307" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">API Gateway</text>
+<rect x="503" y="280" width="73" height="40" rx="9" fill="#9b7bff" fill-opacity=".07"/><rect class="c19" x="503" y="280" width="73" height="40" rx="9" fill="none" stroke="#9b7bff" stroke-width="1.6"/>
+<text x="539.643" y="307" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">SNS</text>
+<rect x="586" y="280" width="74" height="40" rx="9" fill="#9b7bff" fill-opacity=".07"/><rect class="c20" x="586" y="280" width="74" height="40" rx="9" fill="none" stroke="#9b7bff" stroke-width="1.6"/>
+<text x="623.099" y="307" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">SQS</text>
+<rect x="30" y="348" width="4" height="28" rx="2" fill="#9b7bff"/>
+<text x="46" y="369" font-size="19" font-weight="700" fill="#eaf1ff">Azure</text>
+<path d="M30 331H966" stroke="#1f2d55" stroke-width="1" opacity=".6"/>
+<rect x="212" y="342" width="131" height="40" rx="9" fill="#9b7bff" fill-opacity=".07"/><rect class="c21" x="212" y="342" width="131" height="40" rx="9" fill="none" stroke="#9b7bff" stroke-width="1.6"/>
+<text x="277.364" y="369" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Functions</text>
+<rect x="353" y="342" width="215" height="40" rx="9" fill="#9b7bff" fill-opacity=".07"/><rect class="c22" x="353" y="342" width="215" height="40" rx="9" fill="none" stroke="#9b7bff" stroke-width="1.6"/>
+<text x="460.444" y="369" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Durable Functions</text>
+<rect x="578" y="342" width="151" height="40" rx="9" fill="#9b7bff" fill-opacity=".07"/><rect class="c23" x="578" y="342" width="151" height="40" rx="9" fill="none" stroke="#9b7bff" stroke-width="1.6"/>
+<text x="653.867" y="369" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Service Bus</text>
+<rect x="740" y="342" width="142" height="40" rx="9" fill="#9b7bff" fill-opacity=".07"/><rect class="c24" x="740" y="342" width="142" height="40" rx="9" fill="none" stroke="#9b7bff" stroke-width="1.6"/>
+<text x="810.332" y="369" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">AI Foundry</text>
+<rect x="30" y="410" width="4" height="28" rx="2" fill="#4ade80"/>
+<text x="46" y="431" font-size="19" font-weight="700" fill="#eaf1ff">Delivery</text>
+<path d="M30 393H966" stroke="#1f2d55" stroke-width="1" opacity=".6"/>
+<rect x="212" y="404" width="177" height="40" rx="9" fill="#4ade80" fill-opacity=".07"/><rect class="c25" x="212" y="404" width="177" height="40" rx="9" fill="none" stroke="#4ade80" stroke-width="1.6"/>
+<text x="300.335" y="431" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Azure DevOps</text>
+<rect x="399" y="404" width="132" height="40" rx="9" fill="#4ade80" fill-opacity=".07"/><rect class="c26" x="399" y="404" width="132" height="40" rx="9" fill="none" stroke="#4ade80" stroke-width="1.6"/>
+<text x="464.779" y="431" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Terraform</text>
+<rect x="541" y="404" width="103" height="40" rx="9" fill="#4ade80" fill-opacity=".07"/><rect class="c27" x="541" y="404" width="103" height="40" rx="9" fill="none" stroke="#4ade80" stroke-width="1.6"/>
+<text x="592.303" y="431" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Docker</text>
+<rect x="654" y="404" width="149" height="40" rx="9" fill="#4ade80" fill-opacity=".07"/><rect class="c28" x="654" y="404" width="149" height="40" rx="9" fill="none" stroke="#4ade80" stroke-width="1.6"/>
+<text x="728.064" y="431" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Kubernetes</text>
+<rect x="812" y="404" width="68" height="40" rx="9" fill="#4ade80" fill-opacity=".07"/><rect class="c29" x="812" y="404" width="68" height="40" rx="9" fill="none" stroke="#4ade80" stroke-width="1.6"/>
+<text x="846.532" y="431" font-size="19" font-weight="600" fill="#eaf1ff" text-anchor="middle">Jira</text>
+<g class="sh30" transform="translate(-360 0)"><polygon points="80,0 260,0 180,478 0,478" fill="url(#sh30)"/></g>
+</g>
+<rect x=".75" y=".75" width="998.5" height="476.5" rx="17.5" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+<path d="M32 14H14V32" fill="none" stroke="#2de2ff" stroke-width="1.5" opacity=".55"/>
+<path d="M968 14H986V32" fill="none" stroke="#2de2ff" stroke-width="1.5" opacity=".55"/>
+<path d="M32 464H14V446" fill="none" stroke="#2de2ff" stroke-width="1.5" opacity=".55"/>
+<path d="M968 464H986V446" fill="none" stroke="#2de2ff" stroke-width="1.5" opacity=".55"/>
+<text x="964" y="30" font-size="12.5" font-weight="400" fill="#5d6e9a" text-anchor="end" class="m" letter-spacing="1.5">STACK</text>
+</svg>
